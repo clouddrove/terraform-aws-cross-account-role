@@ -21,4 +21,5 @@ jobs:
       provider: 'aws'
       target_branch: 'master'
       aws_region: 'ca-central-1'
-    secrets: inherit
+    secrets: 
+      BUILD_ROLE: ${{ secrets.BUILD_ROLE }}
